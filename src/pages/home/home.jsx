@@ -1,3 +1,4 @@
+import heroimage from "/heroimage.png";
 import style from "./home.module.css"
 function Home(){
     return(
@@ -18,8 +19,10 @@ function Home(){
             {/* <button className={style.button}>Get Involved</button> */}
             
         <div >
-        <img className={style.image} src="heroimage.png"></img>
-        
+        {/* <img className={style.image} src="./../../public/heroimage.png"></img> */}
+        {/* <img className={style.image} src="heroimage.png" alt="Hero" /> */}
+
+<img className={style.image} src={heroimage} alt="Hero" />
         </div>
         </>
         

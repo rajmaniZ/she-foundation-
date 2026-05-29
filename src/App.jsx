@@ -18,8 +18,9 @@ function App() {
       style={{
         backgroundImage: `url(${background})`,
         minHeight: "100vh",
+        minWidth:"100vw",
         backgroundSize: "cover",
-        backgroundPosition: "center",
+        // backgroundPosition: "center",
       }}
     >
       {/* Navbar stays always visible */}
